@@ -1,0 +1,4 @@
+2025-08-08 11:03:30,358 - api_test - INFO - 请求方法：get
+2025-08-08 11:03:30,359 - api_test - INFO - 请求URL：https://reqres.in/api/api/users
+2025-08-08 11:03:31,167 - api_test - INFO - 响应状态码：401
+2025-08-08 11:03:31,168 - api_test - INFO - 响应内容：{"error":"Missing API key"}

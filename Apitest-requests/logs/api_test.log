@@ -1,0 +1,601 @@
+2025-08-08 10:06:26,389 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:11:22,388 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:11:35,859 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:16:14,004 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:16:14,240 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:16:50,217 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:16:50,442 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:26:10,675 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:26:10,927 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:28:45,880 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:28:46,123 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:48:36,679 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:48:36,970 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:58:02,242 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:58:02,486 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:59:50,179 - api_test - INFO - 配置文件加载成功
+2025-08-08 10:59:50,424 - api_test - INFO - 配置文件加载成功
+2025-08-08 11:03:30,078 - api_test - INFO - 配置文件加载成功
+2025-08-08 11:03:30,351 - api_test - INFO - 配置文件加载成功
+2025-08-08 11:03:30,358 - api_test - INFO - 请求方法：get
+2025-08-08 11:03:30,359 - api_test - INFO - 请求URL：https://reqres.in/api/api/users
+2025-08-08 11:03:31,167 - api_test - INFO - 响应状态码：401
+2025-08-08 11:03:31,168 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 11:03:31,312 - api_test - INFO - 请求方法：get
+2025-08-08 11:03:31,312 - api_test - INFO - 请求URL：https://reqres.in/api/api/users/1
+2025-08-08 11:03:33,085 - api_test - INFO - 响应状态码：401
+2025-08-08 11:03:33,086 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 11:03:33,108 - api_test - INFO - 请求方法：get
+2025-08-08 11:03:33,108 - api_test - INFO - 请求URL：https://reqres.in/api/api/users/999
+2025-08-08 11:03:33,868 - api_test - INFO - 响应状态码：401
+2025-08-08 11:03:33,869 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 15:54:45,850 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:54:49,473 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:54:49,931 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:54:50,235 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:54:50,531 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:54:50,780 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:54:50,780 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:54:50,780 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:54:50,782 - api_test - INFO - 请求方法：get
+2025-08-08 15:54:50,782 - api_test - INFO - 请求方法：get
+2025-08-08 15:54:50,782 - api_test - INFO - 请求URL：http://dev.example.com/api/users/1
+2025-08-08 15:54:50,782 - api_test - INFO - 请求URL：http://dev.example.com/api/users
+2025-08-08 15:54:50,782 - api_test - INFO - 请求URL：http://dev.example.com/api/users/999
+2025-08-08 15:54:51,050 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x000002453D56D208>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:54:51,050 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users/1 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000023DBA42D808>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:54:51,050 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users/999 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x00000261222F2508>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:57:37,533 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:57:40,967 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:57:41,417 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:57:41,799 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:57:42,061 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:57:42,309 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:57:42,309 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:57:42,311 - api_test - INFO - 请求方法：get
+2025-08-08 15:57:42,311 - api_test - INFO - 请求URL：http://dev.example.com/api/users
+2025-08-08 15:57:42,311 - api_test - INFO - 请求方法：get
+2025-08-08 15:57:42,311 - api_test - INFO - 请求方法：get
+2025-08-08 15:57:42,311 - api_test - INFO - 请求URL：http://dev.example.com/api/users/999
+2025-08-08 15:57:42,311 - api_test - INFO - 请求URL：http://dev.example.com/api/users/1
+2025-08-08 15:57:42,320 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users/999 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x00000244F8732548>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:58:09,776 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:58:10,069 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:58:10,073 - api_test - INFO - 请求方法：get
+2025-08-08 15:58:10,073 - api_test - INFO - 请求URL：http://dev.example.com/api/users
+2025-08-08 15:58:10,357 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000019CF8F9F708>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:58:10,638 - api_test - INFO - 请求方法：get
+2025-08-08 15:58:10,639 - api_test - INFO - 请求URL：http://dev.example.com/api/users/1
+2025-08-08 15:58:10,641 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users/1 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000019CF9146608>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:58:10,796 - api_test - INFO - 请求方法：get
+2025-08-08 15:58:10,796 - api_test - INFO - 请求URL：http://dev.example.com/api/users/999
+2025-08-08 15:58:10,799 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users/999 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000019CF942DE08>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:58:29,734 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:58:30,038 - api_test - INFO - 配置文件加载成功
+2025-08-08 15:58:30,039 - api_test - INFO - 请求方法：get
+2025-08-08 15:58:30,040 - api_test - INFO - 请求URL：http://dev.example.com/api/users
+2025-08-08 15:58:30,301 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000016DE54EF708>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:58:30,684 - api_test - INFO - 请求方法：get
+2025-08-08 15:58:30,684 - api_test - INFO - 请求URL：http://dev.example.com/api/users/1
+2025-08-08 15:58:30,686 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users/1 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000016DE5716148>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 15:58:30,827 - api_test - INFO - 请求方法：get
+2025-08-08 15:58:30,827 - api_test - INFO - 请求URL：http://dev.example.com/api/users/999
+2025-08-08 15:58:30,830 - api_test - ERROR - 请求发生异常:HTTPConnectionPool(host='dev.example.com', port=80): Max retries exceeded with url: /api/users/999 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x0000016DE57D0708>: Failed to resolve 'dev.example.com' ([Errno 11001] getaddrinfo failed)"))
+2025-08-08 16:02:12,459 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:02:12,716 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:02:12,717 - api_test - INFO - 请求方法：get
+2025-08-08 16:02:12,718 - api_test - INFO - 请求URL：https://reqres.in/api/api/users
+2025-08-08 16:02:13,520 - api_test - INFO - 响应状态码：401
+2025-08-08 16:02:13,520 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:02:13,647 - api_test - INFO - 请求方法：get
+2025-08-08 16:02:13,647 - api_test - INFO - 请求URL：https://reqres.in/api/api/users/1
+2025-08-08 16:02:14,384 - api_test - INFO - 响应状态码：401
+2025-08-08 16:02:14,385 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:02:14,395 - api_test - INFO - 请求方法：get
+2025-08-08 16:02:14,395 - api_test - INFO - 请求URL：https://reqres.in/api/api/users/999
+2025-08-08 16:02:15,180 - api_test - INFO - 响应状态码：401
+2025-08-08 16:02:15,180 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:04:52,607 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:04:56,046 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:04:56,471 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:04:56,818 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:04:57,046 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:04:57,289 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:04:57,289 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:04:57,291 - api_test - INFO - 请求方法：get
+2025-08-08 16:04:57,291 - api_test - INFO - 请求方法：get
+2025-08-08 16:04:57,291 - api_test - INFO - 请求方法：get
+2025-08-08 16:04:57,291 - api_test - INFO - 请求URL：https://reqres.in/api/api/users/999
+2025-08-08 16:04:57,291 - api_test - INFO - 请求URL：https://reqres.in/api/api/users
+
+2025-08-08 16:04:57,298 - api_test - INFO - 请求方法：post
+2025-08-08 16:04:57,298 - api_test - INFO - 请求URL：https://reqres.in/api/api/users
+2025-08-08 16:04:57,299 - api_test - INFO - 请求参数：{'username': 'test_user2', 'password': 'password456'}
+2025-08-08 16:04:58,034 - api_test - INFO - 响应状态码：401
+2025-08-08 16:04:58,034 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:04:58,052 - api_test - INFO - 响应状态码：401
+2025-08-08 16:04:58,052 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:04:58,076 - api_test - INFO - 响应状态码：401
+2025-08-08 16:04:58,076 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:04:58,113 - api_test - INFO - 响应状态码：401
+2025-08-08 16:04:58,113 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:04:58,184 - api_test - INFO - 请求方法：post
+2025-08-08 16:04:58,184 - api_test - INFO - 请求URL：https://reqres.in/api/api/users
+2025-08-08 16:04:58,184 - api_test - INFO - 请求参数：{'username': 'invalid_user', 'password': 'wrong_password'}
+2025-08-08 16:04:58,262 - api_test - INFO - 请求方法：post
+2025-08-08 16:04:58,263 - api_test - INFO - 请求URL：https://reqres.in/api/api/users
+2025-08-08 16:04:58,263 - api_test - INFO - 请求参数：{'username': 'test_user1', 'password': 'password123'}
+2025-08-08 16:04:58,955 - api_test - INFO - 响应状态码：401
+2025-08-08 16:04:58,956 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:05:00,009 - api_test - INFO - 响应状态码：401
+2025-08-08 16:05:00,010 - api_test - INFO - 响应内容：{"error":"Missing API key"}
+2025-08-08 16:51:08,530 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:51:08,787 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:54:46,808 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:54:47,064 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:54:47,065 - api_test - INFO - 请求方法：post
+2025-08-08 16:54:47,066 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 16:54:47,066 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 16:54:49,532 - api_test - INFO - 响应状态码：200
+2025-08-08 16:54:49,532 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"1609ms","success":false}
+2025-08-08 16:54:49,533 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 16:55:38,628 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:55:38,870 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:55:38,872 - api_test - INFO - 请求方法：post
+2025-08-08 16:55:38,872 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 16:55:38,872 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 16:55:41,680 - api_test - INFO - 响应状态码：200
+2025-08-08 16:55:41,680 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"1916ms","success":false}
+2025-08-08 16:55:41,683 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 16:57:44,027 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:57:44,281 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:57:44,282 - api_test - INFO - 请求方法：post
+2025-08-08 16:57:44,283 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 16:57:44,283 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 16:57:47,602 - api_test - INFO - 响应状态码：200
+2025-08-08 16:57:47,602 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2432ms","success":false}
+2025-08-08 16:57:47,603 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 16:57:47,604 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 16:58:05,997 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:58:06,254 - api_test - INFO - 配置文件加载成功
+2025-08-08 16:58:06,256 - api_test - INFO - 请求方法：post
+2025-08-08 16:58:06,256 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 16:58:06,256 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 16:58:08,898 - api_test - INFO - 响应状态码：200
+2025-08-08 16:58:08,898 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"1788ms","success":false}
+2025-08-08 16:58:08,899 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 16:58:08,899 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 16:58:08,899 - api_test - INFO - 响应时间断言成功: 2.63845s <= 5s
+2025-08-08 17:13:44,430 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:13:44,679 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:13:44,680 - api_test - INFO - 请求方法：post
+2025-08-08 17:13:44,680 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:13:44,681 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:13:47,219 - api_test - INFO - 响应状态码：200
+2025-08-08 17:13:47,220 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"1408ms","success":false}
+2025-08-08 17:13:47,221 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:13:47,221 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:13:47,332 - api_test - INFO - 请求方法：POST
+2025-08-08 17:13:47,332 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:13:47,333 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:13:48,162 - api_test - INFO - 响应状态码：404
+2025-08-08 17:13:48,163 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:14:59,806 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:15:00,071 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:15:00,072 - api_test - INFO - 请求方法：post
+2025-08-08 17:15:00,073 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:15:00,073 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:15:03,380 - api_test - INFO - 响应状态码：200
+2025-08-08 17:15:03,380 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2450ms","success":false}
+2025-08-08 17:15:03,380 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:15:03,380 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:15:03,493 - api_test - INFO - 请求方法：POST
+2025-08-08 17:15:03,493 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:15:03,493 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:15:04,317 - api_test - INFO - 响应状态码：404
+2025-08-08 17:15:04,317 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:15:36,037 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:15:36,296 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:15:36,297 - api_test - INFO - 请求方法：post
+2025-08-08 17:15:36,298 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:15:36,298 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:15:39,371 - api_test - INFO - 响应状态码：200
+2025-08-08 17:15:39,371 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2274ms","success":false}
+2025-08-08 17:15:39,374 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:15:39,374 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:15:39,486 - api_test - INFO - 请求方法：POST
+2025-08-08 17:15:39,486 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:15:39,486 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:15:40,347 - api_test - INFO - 响应状态码：404
+2025-08-08 17:15:40,348 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:20:48,907 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:20:49,151 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:20:49,153 - api_test - INFO - 请求方法：post
+2025-08-08 17:20:49,153 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:20:49,153 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:20:52,556 - api_test - INFO - 响应状态码：200
+2025-08-08 17:20:52,557 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2455ms","success":false}
+2025-08-08 17:20:52,557 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:20:52,557 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:20:52,557 - api_test - INFO - 响应时间断言成功: 3.399389s <= 5s
+2025-08-08 17:20:52,561 - api_test - INFO - 请求方法：POST
+2025-08-08 17:20:52,561 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:20:52,561 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:20:53,473 - api_test - INFO - 响应状态码：404
+2025-08-08 17:20:53,473 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:22:05,686 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:22:05,923 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:22:05,925 - api_test - INFO - 请求方法：post
+2025-08-08 17:22:05,925 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:22:05,925 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:22:09,104 - api_test - INFO - 响应状态码：200
+2025-08-08 17:22:09,104 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2379ms","success":false}
+2025-08-08 17:22:09,105 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:22:09,105 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:22:09,105 - api_test - INFO - 响应时间断言成功: 3.174798s <= 5s
+2025-08-08 17:22:09,108 - api_test - INFO - 请求方法：POST
+2025-08-08 17:22:09,108 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:22:09,109 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:22:09,904 - api_test - INFO - 响应状态码：404
+2025-08-08 17:22:09,904 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:22:24,841 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:22:25,132 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:22:25,134 - api_test - INFO - 请求方法：post
+2025-08-08 17:22:25,134 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:22:25,134 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:22:28,441 - api_test - INFO - 响应状态码：200
+2025-08-08 17:22:28,441 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2488ms","success":false}
+2025-08-08 17:22:28,442 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:22:28,442 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:22:28,442 - api_test - INFO - 响应时间断言成功: 3.302097s <= 5s
+2025-08-08 17:22:28,446 - api_test - INFO - 请求方法：POST
+2025-08-08 17:22:28,446 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:22:28,446 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:22:29,275 - api_test - INFO - 响应状态码：404
+2025-08-08 17:22:29,275 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:22:59,611 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:22:59,864 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:22:59,865 - api_test - INFO - 请求方法：post
+2025-08-08 17:22:59,865 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:22:59,865 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:23:03,113 - api_test - INFO - 响应状态码：200
+2025-08-08 17:23:03,114 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2471ms","success":false}
+2025-08-08 17:23:03,114 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:23:03,115 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:23:03,115 - api_test - INFO - 响应时间断言成功: 3.243833s <= 5s
+2025-08-08 17:23:03,117 - api_test - INFO - 请求方法：POST
+2025-08-08 17:23:03,117 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:23:03,118 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:23:03,921 - api_test - INFO - 响应状态码：404
+2025-08-08 17:23:03,922 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:23:54,744 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:23:55,010 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:23:55,012 - api_test - INFO - 请求方法：post
+2025-08-08 17:23:55,012 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:23:55,012 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:23:58,468 - api_test - INFO - 响应状态码：200
+2025-08-08 17:23:58,468 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2588ms","success":false}
+2025-08-08 17:23:58,469 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:23:58,469 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:23:58,470 - api_test - INFO - 响应时间断言成功: 3.451962s <= 5s
+2025-08-08 17:23:58,472 - api_test - INFO - 请求方法：POST
+2025-08-08 17:23:58,472 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:23:58,472 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:23:59,906 - api_test - INFO - 响应状态码：404
+2025-08-08 17:23:59,907 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:24:50,051 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:24:50,343 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:24:50,344 - api_test - INFO - 请求方法：post
+2025-08-08 17:24:50,345 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:24:50,345 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:24:53,442 - api_test - INFO - 响应状态码：200
+2025-08-08 17:24:53,443 - api_test - INFO - 响应内容：{"code":0,"message":"服务器繁忙: Unexpected token 'u', \"username=r\"... is not valid JSON","results":{"raw":{},"routeIndex":5,"path":"/admin/auths/login","bodyCache":{"text":{}}},"elapsed":"2235ms","success":false}
+2025-08-08 17:24:53,443 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:24:53,444 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:24:53,445 - api_test - INFO - 响应时间断言成功: 3.092636s <= 5s
+2025-08-08 17:24:53,447 - api_test - INFO - 请求方法：POST
+2025-08-08 17:24:53,447 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:24:53,448 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:24:54,340 - api_test - INFO - 响应状态码：404
+2025-08-08 17:24:54,341 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:35:19,118 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:35:19,508 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:35:19,509 - api_test - INFO - 请求方法：post
+2025-08-08 17:35:19,510 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:35:19,510 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:35:21,029 - api_test - INFO - 响应状态码：400
+2025-08-08 17:35:21,030 - api_test - INFO - 响应内容：{"success":false,"error":{"issues":[{"expected":"'login' | 'loginByEmail' | 'loginBySms'","received":"undefined","code":"invalid_type","path":["mode"],"message":"Required"}],"name":"ZodError"}}
+2025-08-08 17:35:21,146 - api_test - INFO - 请求方法：POST
+2025-08-08 17:35:21,147 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:35:21,147 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:35:22,615 - api_test - INFO - 响应状态码：404
+2025-08-08 17:35:22,616 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:36:15,431 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:36:15,681 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:36:15,682 - api_test - INFO - 请求方法：post
+2025-08-08 17:36:15,683 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:36:15,683 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:36:16,523 - api_test - INFO - 响应状态码：400
+2025-08-08 17:36:16,524 - api_test - INFO - 响应内容：{"success":false,"error":{"issues":[{"expected":"'login' | 'loginByEmail' | 'loginBySms'","received":"undefined","code":"invalid_type","path":["mode"],"message":"Required"}],"name":"ZodError"}}
+2025-08-08 17:36:16,641 - api_test - INFO - 请求方法：POST
+2025-08-08 17:36:16,641 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/adminhttps://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:36:16,642 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:36:17,395 - api_test - INFO - 响应状态码：404
+2025-08-08 17:36:17,396 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:37:41,121 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:37:41,381 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:37:41,382 - api_test - INFO - 请求方法：post
+2025-08-08 17:37:41,383 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:37:41,383 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:37:42,182 - api_test - INFO - 响应状态码：400
+2025-08-08 17:37:42,182 - api_test - INFO - 响应内容：{"success":false,"error":{"issues":[{"expected":"'login' | 'loginByEmail' | 'loginBySms'","received":"undefined","code":"invalid_type","path":["mode"],"message":"Required"}],"name":"ZodError"}}
+2025-08-08 17:37:42,306 - api_test - INFO - 请求方法：POST
+2025-08-08 17:37:42,306 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:37:42,306 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa'}
+2025-08-08 17:37:43,140 - api_test - INFO - 响应状态码：404
+2025-08-08 17:37:43,140 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:39:25,480 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:39:25,725 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:39:25,727 - api_test - INFO - 请求方法：post
+2025-08-08 17:39:25,727 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:39:25,727 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-08 17:39:27,000 - api_test - INFO - 响应状态码：200
+2025-08-08 17:39:27,000 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"376ms","success":false}
+2025-08-08 17:39:27,001 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:39:27,003 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:39:27,003 - api_test - INFO - 响应时间断言成功: 1.27002s <= 5s
+2025-08-08 17:39:27,007 - api_test - INFO - 请求方法：POST
+2025-08-08 17:39:27,007 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/api/v1/login
+2025-08-08 17:39:27,007 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-08 17:39:27,813 - api_test - INFO - 响应状态码：404
+2025-08-08 17:39:27,813 - api_test - INFO - 响应内容：404 Not Found
+2025-08-08 17:40:51,022 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:40:51,259 - api_test - INFO - 配置文件加载成功
+2025-08-08 17:40:51,260 - api_test - INFO - 请求方法：post
+2025-08-08 17:40:51,261 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:40:51,261 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-08 17:40:52,668 - api_test - INFO - 响应状态码：200
+2025-08-08 17:40:52,668 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"338ms","success":false}
+2025-08-08 17:40:52,669 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-08 17:40:52,669 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-08 17:40:52,670 - api_test - INFO - 响应时间断言成功: 1.405179s <= 5s
+2025-08-08 17:40:52,673 - api_test - INFO - 请求方法：POST
+2025-08-08 17:40:52,673 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-08 17:40:52,673 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-08 17:40:53,819 - api_test - INFO - 响应状态码：200
+2025-08-08 17:40:53,819 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"317ms","success":false}
+2025-08-11 09:48:29,527 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:48:29,818 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:48:29,820 - api_test - INFO - 请求方法：post
+2025-08-11 09:48:29,820 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:48:29,820 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-11 09:48:31,804 - api_test - INFO - 响应状态码：200
+2025-08-11 09:48:31,804 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"940ms","success":false}
+2025-08-11 09:48:31,804 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 09:48:31,813 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 09:48:31,813 - api_test - INFO - 响应时间断言成功: 1.979549s <= 5s
+2025-08-11 09:48:31,818 - api_test - INFO - 请求方法：POST
+2025-08-11 09:48:31,818 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:48:31,818 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-11 09:48:33,088 - api_test - INFO - 响应状态码：200
+2025-08-11 09:48:33,088 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"364ms","success":false}
+2025-08-11 09:53:13,776 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:53:14,015 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:53:14,016 - api_test - INFO - 请求方法：post
+2025-08-11 09:53:14,016 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:53:14,016 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-11 09:53:15,657 - api_test - INFO - 响应状态码：200
+2025-08-11 09:53:15,658 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"800ms","success":false}
+2025-08-11 09:53:15,658 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 09:53:15,658 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 09:53:15,659 - api_test - INFO - 响应时间断言成功: 1.637157s <= 5s
+2025-08-11 09:53:15,661 - api_test - INFO - 请求方法：POST
+2025-08-11 09:53:15,661 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:53:15,662 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-11 09:53:16,872 - api_test - INFO - 响应状态码：200
+2025-08-11 09:53:16,872 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"382ms","success":false}
+2025-08-11 09:54:38,784 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:54:39,114 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:54:39,116 - api_test - INFO - 请求方法：post
+2025-08-11 09:54:39,116 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:54:39,117 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-11 09:54:40,515 - api_test - INFO - 响应状态码：200
+2025-08-11 09:54:40,515 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"302ms","success":false}
+2025-08-11 09:54:40,516 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 09:54:40,516 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 09:54:40,516 - api_test - INFO - 响应时间断言成功: 1.393236s <= 5s
+2025-08-11 09:54:40,518 - api_test - INFO - 请求方法：POST
+2025-08-11 09:54:40,518 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:54:40,519 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-11 09:54:41,657 - api_test - INFO - 响应状态码：200
+2025-08-11 09:54:41,658 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"369ms","success":false}
+2025-08-11 09:54:41,660 - api_test - INFO - 请求方法：get
+2025-08-11 09:54:41,660 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/getUserInfo
+2025-08-11 09:54:41,661 - api_test - INFO - 请求头：{'Authorization': 'Bearer None'}
+2025-08-11 09:54:42,492 - api_test - INFO - 响应状态码：200
+2025-08-11 09:54:42,493 - api_test - INFO - 响应内容：{"code":401,"message":"身份信息错误","results":{"auth_token":""},"elapsed":"0ms","success":false}
+2025-08-11 09:54:42,493 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 09:54:42,494 - api_test - INFO - JSON key断言成功: message 存在
+2025-08-11 09:55:48,701 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:55:48,954 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:55:48,955 - api_test - INFO - 请求方法：post
+2025-08-11 09:55:48,955 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:55:48,956 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-11 09:55:50,104 - api_test - INFO - 响应状态码：200
+2025-08-11 09:55:50,104 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"346ms","success":false}
+2025-08-11 09:55:50,104 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 09:55:50,105 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 09:55:50,105 - api_test - INFO - 响应时间断言成功: 1.144732s <= 5s
+2025-08-11 09:55:50,107 - api_test - INFO - 请求方法：POST
+2025-08-11 09:55:50,107 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:55:50,107 - api_test - INFO - 请求参数：{'username': 'root', 'password': '123456@Aa', 'mode': 'login'}
+2025-08-11 09:55:51,295 - api_test - INFO - 响应状态码：200
+2025-08-11 09:55:51,296 - api_test - INFO - 响应内容：{"code":0,"message":"账户名或密码错误","results":{"mode":"login","password":"123456@Aa"},"elapsed":"358ms","success":false}
+2025-08-11 09:55:51,298 - api_test - INFO - 请求方法：get
+2025-08-11 09:55:51,298 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/getUserInfo
+2025-08-11 09:55:51,298 - api_test - INFO - 请求头：{'Authorization': 'Bearer None'}
+2025-08-11 09:55:52,124 - api_test - INFO - 响应状态码：200
+2025-08-11 09:55:52,124 - api_test - INFO - 响应内容：{"code":401,"message":"身份信息错误","results":{"auth_token":""},"elapsed":"0ms","success":false}
+2025-08-11 09:55:52,125 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 09:55:52,125 - api_test - INFO - JSON key断言成功: message 存在
+2025-08-11 09:59:53,736 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:59:53,998 - api_test - INFO - 配置文件加载成功
+2025-08-11 09:59:53,999 - api_test - INFO - 请求方法：post
+2025-08-11 09:59:54,000 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:59:54,000 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 09:59:55,528 - api_test - INFO - 响应状态码：200
+2025-08-11 09:59:55,529 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyMzk2MDQ5fQ.I_1IwFZNevn4l6P0QgGyWc1xljumee8Z4k4pqgXROkI"},"elapsed":"690ms","success":true}
+2025-08-11 09:59:55,529 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 09:59:55,530 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 09:59:55,530 - api_test - INFO - 响应时间断言成功: 1.525218s <= 5s
+2025-08-11 09:59:55,532 - api_test - INFO - 请求方法：POST
+2025-08-11 09:59:55,532 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 09:59:55,533 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 09:59:57,089 - api_test - INFO - 响应状态码：200
+2025-08-11 09:59:57,089 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyMzk3NjA1fQ.7LJkcamgZYzByZpEUd0n8Gn8Jco9OYpufkCJv7sze3M"},"elapsed":"682ms","success":true}
+2025-08-11 10:00:36,772 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:00:37,008 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:00:37,009 - api_test - INFO - 请求方法：post
+2025-08-11 10:00:37,009 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:00:37,009 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:00:38,578 - api_test - INFO - 响应状态码：200
+2025-08-11 10:00:38,579 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNDM4OTk2fQ.OXMCCfD-tOhkcPBuciRtPiLRphitYJq0rb_WO1ug39o"},"elapsed":"782ms","success":true}
+2025-08-11 10:00:38,580 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:00:38,580 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 10:00:38,580 - api_test - INFO - 响应时间断言成功: 1.565424s <= 5s
+2025-08-11 10:00:38,582 - api_test - INFO - 请求方法：POST
+2025-08-11 10:00:38,582 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:00:38,582 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:00:39,982 - api_test - INFO - 响应状态码：200
+2025-08-11 10:00:39,983 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNDQwNTM1fQ.dE4fZnI5rgCKBK1VDkrqbTqKg76Lhv3yd8mBPpHRtpQ"},"elapsed":"673ms","success":true}
+2025-08-11 10:00:55,545 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:00:55,778 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:00:55,779 - api_test - INFO - 请求方法：post
+2025-08-11 10:00:55,779 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:00:55,780 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:00:57,476 - api_test - INFO - 响应状态码：200
+2025-08-11 10:00:57,477 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNDU3OTk1fQ.Ua0TqP-B4OgbXIysu-rfhRoXueWQgZg_eJ9hzcx1RSY"},"elapsed":"708ms","success":true}
+2025-08-11 10:00:57,477 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:00:57,478 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 10:00:57,478 - api_test - INFO - 响应时间断言成功: 1.693139s <= 5s
+2025-08-11 10:00:57,480 - api_test - INFO - 请求方法：POST
+2025-08-11 10:00:57,480 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:00:57,480 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:00:59,034 - api_test - INFO - 响应状态码：200
+2025-08-11 10:00:59,034 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNDU5NTE5fQ.k58-V0_ZU-PEuveNntzUbXdDZ-GxoouXiFSBTV7Jafw"},"elapsed":"712ms","success":true}
+2025-08-11 10:00:59,035 - api_test - INFO - 请求方法：get
+2025-08-11 10:00:59,036 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/getUserInfo
+2025-08-11 10:00:59,036 - api_test - INFO - 请求头：{'Authorization': 'Bearer quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNDU5NTE5fQ.k58-V0_ZU-PEuveNntzUbXdDZ-GxoouXiFSBTV7Jafw'}
+2025-08-11 10:00:59,932 - api_test - INFO - 响应状态码：200
+2025-08-11 10:00:59,933 - api_test - INFO - 响应内容：{"code":401,"message":"身份信息错误","results":{"auth_token":""},"elapsed":"0ms","success":false}
+2025-08-11 10:00:59,933 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:00:59,934 - api_test - INFO - JSON key断言成功: message 存在
+2025-08-11 10:01:51,608 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:01:51,851 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:01:51,852 - api_test - INFO - 请求方法：post
+2025-08-11 10:01:51,852 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:01:51,852 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:01:53,364 - api_test - INFO - 响应状态码：200
+2025-08-11 10:01:53,365 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNTEzODk0fQ.Mnutdmn_hksudEbNYp3IIRAoiiE7jCTIWCd6K1OZFIU"},"elapsed":"661ms","success":true}
+2025-08-11 10:01:53,365 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:01:53,365 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 10:01:53,366 - api_test - INFO - 响应时间断言成功: 1.507955s <= 5s
+2025-08-11 10:01:53,367 - api_test - INFO - 请求方法：POST
+2025-08-11 10:01:53,368 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:01:53,368 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:01:54,929 - api_test - INFO - 响应状态码：200
+2025-08-11 10:01:54,930 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNTE1NDI1fQ.zfNL07i06r_o5zcyVdhSY2Lu9KNcSnVR9zyEPWpMDmw"},"elapsed":"692ms","success":true}
+2025-08-11 10:01:54,931 - api_test - INFO - 请求方法：get
+2025-08-11 10:01:54,931 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/getUserInfo
+2025-08-11 10:01:54,931 - api_test - INFO - 请求头：{'Authorization': 'Bearer quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNTE1NDI1fQ.zfNL07i06r_o5zcyVdhSY2Lu9KNcSnVR9zyEPWpMDmw'}
+2025-08-11 10:01:55,742 - api_test - INFO - 响应状态码：200
+2025-08-11 10:01:55,743 - api_test - INFO - 响应内容：{"code":401,"message":"身份信息错误","results":{"auth_token":""},"elapsed":"0ms","success":false}
+2025-08-11 10:01:55,743 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:01:55,743 - api_test - INFO - JSON key断言成功: message 存在
+2025-08-11 10:02:44,518 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:02:44,760 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:02:44,761 - api_test - INFO - 请求方法：post
+2025-08-11 10:02:44,761 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:02:44,761 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:02:46,215 - api_test - INFO - 响应状态码：200
+2025-08-11 10:02:46,216 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNTY2NzgyfQ.fWZhMEfb2-pX3-cI3AwAubUS1JYwekPc_VU3kZl1y6Y"},"elapsed":"648ms","success":true}
+2025-08-11 10:02:46,216 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:02:46,217 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 10:02:46,217 - api_test - INFO - 响应时间断言成功: 1.450946s <= 5s
+2025-08-11 10:02:46,219 - api_test - INFO - 请求方法：POST
+2025-08-11 10:02:46,219 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:02:46,219 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:02:47,677 - api_test - INFO - 响应状态码：200
+2025-08-11 10:02:47,678 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNTY4MjE3fQ.jPXkgc7DN53yTUqZRXqSf-k5TmLpveR5BCfzUFREuEo"},"elapsed":"683ms","success":true}
+2025-08-11 10:02:47,679 - api_test - INFO - 请求方法：get
+2025-08-11 10:02:47,679 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/getUserInfo
+2025-08-11 10:02:47,679 - api_test - INFO - 请求头：{'Authorization': 'Bearer quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNTY4MjE3fQ.jPXkgc7DN53yTUqZRXqSf-k5TmLpveR5BCfzUFREuEo'}
+2025-08-11 10:02:48,473 - api_test - INFO - 响应状态码：200
+2025-08-11 10:02:48,474 - api_test - INFO - 响应内容：{"code":401,"message":"身份信息错误","results":{"auth_token":""},"elapsed":"0ms","success":false}
+2025-08-11 10:02:48,474 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:02:48,474 - api_test - INFO - JSON key断言成功: message 存在
+2025-08-11 10:05:31,656 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:05:31,894 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:05:31,895 - api_test - INFO - 请求方法：post
+2025-08-11 10:05:31,895 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:05:31,896 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:05:33,942 - api_test - INFO - 响应状态码：200
+2025-08-11 10:05:33,942 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzMzOTMwfQ.Qz_5F72znQXoD9r9s-7HTX_ku9E26NWV_rFNIvgQdas"},"elapsed":"1221ms","success":true}
+2025-08-11 10:05:33,942 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:05:33,942 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 10:05:33,943 - api_test - INFO - 响应时间断言成功: 2.042561s <= 5s
+2025-08-11 10:05:33,945 - api_test - INFO - 请求方法：POST
+2025-08-11 10:05:33,945 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:05:33,945 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:05:35,393 - api_test - INFO - 响应状态码：200
+2025-08-11 10:05:35,394 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzM1ODk5fQ.McV8Qk0R74sXiO-Z1HwsveRfQQ-TGTM1sSvCsgRqvW8"},"elapsed":"707ms","success":true}
+2025-08-11 10:05:35,394 - api_test - INFO - 请求方法：get
+2025-08-11 10:05:35,394 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/getUserInfo
+2025-08-11 10:05:35,394 - api_test - INFO - 请求头：{'Auth_token': 'Bearer quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzM1ODk5fQ.McV8Qk0R74sXiO-Z1HwsveRfQQ-TGTM1sSvCsgRqvW8'}
+2025-08-11 10:05:36,151 - api_test - INFO - 响应状态码：200
+2025-08-11 10:05:36,152 - api_test - INFO - 响应内容：{"code":404,"message":"身份信息验证异常","results":{"auth_token":"Bearer quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzM1ODk5fQ.McV8Qk0R74sXiO-Z1HwsveRfQQ-TGTM1sSvCsgRqvW8","error":"invalid JWT token: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzM1ODk5fQ.McV8Qk0R74sXiO-Z1HwsveRfQQ-TGTM1sSvCsgRqvW8"},"elapsed":"0ms","success":false}
+2025-08-11 10:05:36,152 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:05:36,152 - api_test - INFO - JSON key断言成功: message 存在
+2025-08-11 10:06:29,877 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:06:30,125 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:06:30,127 - api_test - INFO - 请求方法：post
+2025-08-11 10:06:30,127 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:06:30,127 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:06:31,978 - api_test - INFO - 响应状态码：200
+2025-08-11 10:06:31,978 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzkyMTQ1fQ.1HAoLyi7pzBLU4Nl3V9llDCt4hzH2w2P8eZ_bcU63kY"},"elapsed":"766ms","success":true}
+2025-08-11 10:06:31,979 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:06:31,979 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 10:06:31,980 - api_test - INFO - 响应时间断言成功: 1.846406s <= 5s
+2025-08-11 10:06:31,981 - api_test - INFO - 请求方法：POST
+2025-08-11 10:06:31,982 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:06:31,983 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:06:33,501 - api_test - INFO - 响应状态码：200
+2025-08-11 10:06:33,502 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzk0MDY5fQ.SzWqLIhBiv_E_S5T2neHFa4rilltxJLzmni96_8AjL8"},"elapsed":"648ms","success":true}
+2025-08-11 10:06:33,503 - api_test - INFO - 请求方法：get
+2025-08-11 10:06:33,504 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/getUserInfo
+2025-08-11 10:06:33,504 - api_test - INFO - 请求头：{'Auth_token': {'quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzk0MDY5fQ.SzWqLIhBiv_E_S5T2neHFa4rilltxJLzmni96_8AjL8'}}
+2025-08-11 10:06:33,505 - api_test - ERROR - 请求发生异常:Header part ({'quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzk0MDY5fQ.SzWqLIhBiv_E_S5T2neHFa4rilltxJLzmni96_8AjL8'}) from ('Auth_token', {'quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyNzk0MDY5fQ.SzWqLIhBiv_E_S5T2neHFa4rilltxJLzmni96_8AjL8'}) must be of type str or bytes, not <class 'set'>
+2025-08-11 10:07:08,826 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:07:09,063 - api_test - INFO - 配置文件加载成功
+2025-08-11 10:07:09,064 - api_test - INFO - 请求方法：post
+2025-08-11 10:07:09,064 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:07:09,064 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:07:10,564 - api_test - INFO - 响应状态码：200
+2025-08-11 10:07:10,565 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyODMxMDg4fQ.aqZBD1zjrK55ehMuOvBkho1S8mfvJasGiEgQ3JCrtOk"},"elapsed":"689ms","success":true}
+2025-08-11 10:07:10,565 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:07:10,565 - api_test - INFO - JSON key断言成功: results 存在
+2025-08-11 10:07:10,566 - api_test - INFO - 响应时间断言成功: 1.496598s <= 5s
+2025-08-11 10:07:10,568 - api_test - INFO - 请求方法：POST
+2025-08-11 10:07:10,568 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/login
+2025-08-11 10:07:10,568 - api_test - INFO - 请求参数：{'username': 'root', 'password': '6a1c3b4119200a13866b0dabf30d8835', 'mode': 'login'}
+2025-08-11 10:07:11,995 - api_test - INFO - 响应状态码：200
+2025-08-11 10:07:11,995 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"token":"quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyODMyNTU0fQ.DwqzdMRJZnc0Vdjj9wN1N4boiwlHfUnwOnV97HTH420"},"elapsed":"649ms","success":true}
+2025-08-11 10:07:11,997 - api_test - INFO - 请求方法：get
+2025-08-11 10:07:11,997 - api_test - INFO - 请求URL：https://api-quickvo.devplay.cc/admin/auths/getUserInfo
+2025-08-11 10:07:11,997 - api_test - INFO - 请求头：{'Auth_token': 'quickvo.eyJpZCI6IjM4QUM5MUQ0QTgyRDk2NkZBRTUwNjE4OTkxRUIxNDZCIiwiZXhwIjoxNzU1NDgyODMyNTU0fQ.DwqzdMRJZnc0Vdjj9wN1N4boiwlHfUnwOnV97HTH420'}
+2025-08-11 10:07:13,384 - api_test - INFO - 响应状态码：200
+2025-08-11 10:07:13,385 - api_test - INFO - 响应内容：{"code":200,"message":"成功","results":{"id":"38AC91D4A82D966FAE50618991EB146B","username":"super","password":"6a1c3b4119200a13866b0dabf30d8835","initial_password":"","nickname":"Super","avatar":"","mobile":"","email":"","sex":0,"birthday":null,"roles":"user","headstart_num":20,"status":"0","register_date":"2025-04-15T06:53:30.261Z","register_ip":"","last_login_date":"2025-04-15T06:53:30.261Z","last_login_ip":"","last_active_date":"2025-04-15T06:53:30.261Z","last_active_ip":"","comment":"系统生成，我是超级管理员。","created_ip":"","created_user_id":"","created_at":"2025-04-15T06:53:30.261Z","updated_at":"2025-04-15T06:53:30.261Z","enums":{"zh":{"appDomainnames.status":{"0":"正常","1":"禁用"},"applications.scene":{"1v1-voice":"1V1语音","1v1-video":"1V1视频","language-chat-room":"语聊房","karaoke-room":"K歌房","video-group-chat":"视频群聊","live-streaming-scene":"直播场景","multi-person-meeting":"多人会议","other":"其他"},"applications.status":{"0":"正常","1":"禁用","2":"删除"},"bills.status":{"0":"待结算","1":"已结算"},"messages.status":{"0":"未读","1":"已读"},"messages.type":{"subscription_successful":"订阅成功","renewal_successful":"续订成功","bill_generation":"账单生成","text":"普通文本"},"openusers.origin":{"proactively-register":"主动注册","add-backend":"后台添加"},"openusers.status":{"0":"正常","1":"禁用","2":"审核中","3":"审核拒绝","4":"冻结-欠费","5":"冻结-违规"},"openusers.type":{"personal":"个人","enterprise":"企业"},"packages.charge_type":{"1":"固定总量","2":"实际用量"},"packages.status":{"0":"生效中","1":"已下线"},"packages.subscribe_status":{"0":"未开始","1":"使用中","2":"已使用","3":"已失效"},"services.dimension":{"gb":"GB","minute":"分钟"},"services.type":{"quickvo_rtc":"快沃音视频RTC服务","quickvo_cdn_minute":"快沃CDN分钟计费服务","quickvo_cdn_quantity":"快沃CDN流量计费服务"},"confluenceServers.status":{"0":"在线","1":"离线"},"logs.origin":{"android":"安卓","ios":"苹果","web":"浏览器","server":"服务端"},"logs.type":{"ws_c_timeout":"Websocket 连接超时","webrtc_c_timeout":"Webrtc 连接超时","join_room_error":"加入房间失败","publish_error":"发布失败","subscribe_error":"订阅失败","close_track_error":"关闭轨道失败","heartbeat_e_timeout":"外心跳超时","heartbeat_i_timeout":"内心跳超时","quit_room_error":"退出房间失败","durable_error":"参数异常"},"p2p.nat_type":{"0":"对称型","1":"全锥型","2":"端口限制","3":"IP限制"},"p2p.network_type":{"0":"无线网络","1":"有线网络","2":"移动网络"}},"en":{"appDomainnames.status":{"0":"Normal","1":"Disable"},"applications.scene":{"1v1-voice":"1V1 voice","1v1-video":"1V1 video","language-chat-room":"voice chat room","karaoke-room":"Karaoke room","video-group-chat":"Video group chat","live-streaming-scene":"Live streaming scene","multi-person-meeting":"Multi person meeting","other":"Other"},"applications.status":{"0":"Normal","1":"Disable","2":"Deleted"},"bills.status":{"0":"Pending settlement","1":"Already settled"},"messages.status":{"0":"Unread","1":"Read already"},"messages.type":{"subscription_successful":"Subscription successful","renewal_successful":"Renewal successful","bill_generation":"Bill generation","text":"Normal Text"},"openusers.origin":{"proactively-register":"Proactively register","add-backend":"Add backend"},"openusers.status":{"0":"Normal","1":"Disable","2":"Under review","3":"Review Rejected","4":"Freeze - Arrears","5":"Freeze - Violation"},"openusers.type":{"personal":"Personal","enterprise":"Enterprise"},"packages.charge_type":{"1":"Fixed quantity","2":"Actual usage"},"packages.status":{"0":"Online","1":"Offline"},"packages.subscribe_status":{"0":"Unused","1":"Using","2":"Used","3":"Expired"},"services.dimension":{"gb":"GB","minute":"Minute"},"services.type":{"quickvo_rtc":"QuickVO Basic RTC","quickvo_cdn_minute":"QuickVO CDN Minute Billing","quickvo_cdn_quantity":"QuickVO CDN Data Billing"},"confluenceServers.status":{"0":"Online","1":"Offline"},"logs.origin":{"android":"Android","ios":"IOS","web":"Web","server":"Server"},"logs.type":{"ws_c_timeout":"Websocket Connection Timeout","webrtc_c_timeout":"Webrtc Connection Timeout","join_room_error":"Failed To Join Room","publish_error":"Publication Failed","subscribe_error":"Subscription Failed","close_track_error":"Subscription Failed","heartbeat_e_timeout":"External Heartbeat Timeout","heartbeat_i_timeout":"Inner Heartbeat Timeout","quit_room_error":"Exit Room Failed","durable_error":"Durable Error"},"p2p.nat_type":{"0":"Symmetric","1":"Full Cone","2":"Port Restricted Cone","3":"Restricted Cone"},"p2p.network_type":{"0":"WIFI Network","1":"Wired Network","2":"Mobile Network"}}},"need_set_password":""},"elapsed":"622ms","success":true}
+2025-08-11 10:07:13,386 - api_test - INFO - 状态码断言成功: 200 == 200
+2025-08-11 10:07:13,387 - api_test - INFO - JSON key断言成功: message 存在
+2025-08-11 10:07:13,388 - api_test - INFO - JSON值断言成功: message == 成功
+2025-08-11 10:07:13,388 - api_test - INFO - 响应时间断言成功: 1.385182s <= 5s

@@ -1,0 +1,4 @@
+#测试框架配置
+env: dev
+timeout: 10
+log_level: DEBUG

@@ -1,0 +1,9 @@
+# 测试环境配置
+dev:
+  base_url: "https://api-quickvo.devplay.cc/admin"
+  
+test:
+  base_url: "https://reqres.in/api"
+  
+prod:
+  base_url: "https://api.example.com"

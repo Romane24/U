@@ -1,0 +1,8 @@
+[32mINFO    [0m LoginPage:base_page.py:28 输入文本smy112800成功
+[32mINFO    [0m LoginPage:base_page.py:28 输入文本smy112800成功
+[32mINFO    [0m LoginPage:base_page.py:16 点击元素('xpath', '//*[@id="login"]/div[3]/div/div/div/div/button')成功
+[32mINFO    [0m HomePage:base_page.py:16 点击元素('xpath', '//*[@id="root"]/div/aside/div/ul/li[3]')成功
+[32mINFO    [0m WriteBlockPage:base_page.py:28 输入文本测试标题1成功
+[32mINFO    [0m WriteBlockPage:base_page.py:28 输入文本测试标题1成功
+[32mINFO    [0m WriteBlockPage:base_page.py:28 输入文本测试标题1成功
+[32mINFO    [0m WriteBlockPage:base_page.py:16 点击元素('xpath', '//*[@id="root"]/div/div/main/div[2]/div/div/button[1]')成功

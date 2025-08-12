@@ -1,0 +1,4 @@
+[32mINFO    [0m api_test:request_util.py:22 请求方法：get
+[32mINFO    [0m api_test:request_util.py:23 请求URL：https://reqres.in/api/api/users/1
+[32mINFO    [0m api_test:request_util.py:42 响应状态码：401
+[32mINFO    [0m api_test:request_util.py:43 响应内容：{"error":"Missing API key"}

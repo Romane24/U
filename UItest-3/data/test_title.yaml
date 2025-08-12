@@ -1,0 +1,9 @@
+titles:
+ - title: "测试标题1"
+   summary: "测试标题1"
+   content: "测试标题1"
+   cover: "D:\\U\\UItest-3\\public\\img\\1111.jpg"
+ - title: "测试标题2"
+   summary: "测试标题2"
+   content: "测试标题2"
+   cover: "D:\\U\\UItest-3\\public\\img\\1111.jpg"
